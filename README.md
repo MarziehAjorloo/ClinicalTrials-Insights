@@ -27,6 +27,26 @@ The Power BI dashboard consists of six pages:
 5. **Global AI Research Distribution** – Geographic exploration of AI-related clinical research.
 6. **About & Methodology** – Data sources, processing workflow, identification approach, and limitations.
 
+## Dashboard Preview
+
+### 1. Clinical Trials Overview
+![Clinical Trials Overview](Dashboard/01-Clinical-Trials-Overview.png)
+
+### 2. AI Research Landscape
+![AI Research Landscape](Dashboard/02-AI-Research-Landscape.png)
+
+### 3. Pulmonary & Lung AI Research
+![Pulmonary & Lung AI Research](Dashboard/03-Pulmonary-Lung-AI-Research.png)
+
+### 4. Trends & Insights
+![Trends & Insights](Dashboard/04-Trends-Insights.png)
+
+### 5. Global AI Research Distribution
+![Global AI Research Distribution](Dashboard/05-Global-AI-Research-Distribution.png)
+
+### 6. About & Methodology
+![About & Methodology](Dashboard/06-About-Methodology.png)
+
 ## Methodology
 
 The workflow includes:
