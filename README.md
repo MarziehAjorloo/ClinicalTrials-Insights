@@ -53,3 +53,11 @@ AI-related study identification relies on selected keywords and textual informat
 ## Project Purpose
 
 This project demonstrates the application of data analytics, data modeling, and business intelligence techniques to large-scale healthcare research data.
+
+## Download Dashboard
+
+The complete Power BI dashboard is available for download:
+
+[Download ClinicalTrials Insights (.pbix)](https://healthtechailab.ir/downloads/ClinicalTrials_Insights.pbix)
+
+**File format:** Power BI Desktop (.pbix)
